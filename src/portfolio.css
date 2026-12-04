@@ -261,28 +261,18 @@ body[data-scroll-motion="on"] .expertise-copy p{margin-inline:auto;color:#f0e7f5
 body[data-scroll-motion="on"] .expertise-tags{justify-content:center;margin-top:.7rem}
 @media(max-height:550px){body[data-scroll-motion="on"] .expertise-card{aspect-ratio:auto;min-height:0}.expertise-tags li{padding:.18rem .4rem}}
 @media (max-width: 700px) {
-  body[data-scroll-motion="on"] .expertise-track {
-    height: auto;
-  }
-
   body[data-scroll-motion="on"] .expertise-stage {
-    position: static;
-    display: grid;
     grid-template-columns: minmax(0, 1fr);
-    gap: 1rem;
-    height: auto;
-    overflow: visible;
-    perspective: none;
   }
 
   body[data-scroll-motion="on"] .expertise-stage .expertise-scene {
-    grid-area: auto;
-    width: 100%;
-    opacity: 1;
-    transform: none;
+    width: 88%;
+    transform: translate3d(
+      clamp(-.5rem, var(--area-x, 0px), .5rem),
+      var(--area-y, 0px),
+      var(--area-z, 0px)
+    ) rotateY(clamp(-12deg, var(--area-turn, 0deg), 12deg));
     translate: none;
-    filter: none;
-    z-index: auto;
   }
 
   body[data-scroll-motion="on"] .expertise-card {
