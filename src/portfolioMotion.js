@@ -172,8 +172,7 @@ export function mountPortfolioMotion() {
       const target = slot && landingZone.top < height ? slot.getBoundingClientRect() : null;
       const delayDistance = (index % 4) * 18;
       const landing = target ? 1 - projectRamp(target.top, height * .58 - delayDistance, height * .96 - delayDistance) : 0;
-      const keepsTraveling = tile.matches('.orbit-claude, .orbit-codex');
-      const exit = slot || keepsTraveling ? 0 : 1 - projectRamp(landingZone.top, height * .65, height * .98);
+      const exit = slot ? 0 : 1 - projectRamp(landingZone.top, height * .65, height * .98);
       if (landing === 1) {
         if (tile.parentElement !== slot) slot.append(tile);
         continue;
