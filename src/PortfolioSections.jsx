@@ -39,7 +39,7 @@ export function Opening() {
       <span className="orbit-badge"><svg viewBox="996 824 202 201"><use href="#portrait-source" clipPath="url(#portrait-js)"/></svg></span>
       <span className="orbit-badge"><span className="orbit-emblem orbit-claude" title="Claude"><svg viewBox="0 0 64 64"><path d="M31 32 8 34m23-2L12 20m19 12L21 9m10 23L32 7m-1 25L44 11M31 32l22-13M31 32l25-2m-25 2 21 10M31 32l15 20M31 32l3 25m-3-25L22 54m9-22L9 46"/></svg></span></span>
       <span className="orbit-badge"><span className="orbit-emblem orbit-codex" title="Codex"><svg viewBox="0 0 64 64"><defs><linearGradient id="codex-blue" x1="0" x2="0" y1="0" y2="1"><stop stopColor="#a89af5"/><stop offset=".49" stopColor="#7491f1"/><stop offset="1" stopColor="#4035e7"/></linearGradient></defs><path fill="url(#codex-blue)" d="M33 3c6 0 11 3 14 7 9-1 15 6 14 14 5 6 4 15-2 20-2 8-9 13-16 12-5 7-15 8-21 1-9 2-17-5-17-14C-1 36 1 26 7 22 7 14 14 9 21 9c3-4 7-6 12-6Z"/><path className="codex-prompt" d="m19 25 5 8-5 8m15 0h11"/></svg></span></span>
-      <span className="orbit-badge"><span className="orbit-emblem orbit-oxygen" title="Oxygen Hub"><svg viewBox="0 0 64 64"><defs><linearGradient id="oxygen-shine" x2=".85" y2="1"><stop stopColor="#e5c8ff"/><stop offset=".52" stopColor="#a762ed"/><stop offset="1" stopColor="#4c168c"/></linearGradient></defs><path fill="url(#oxygen-shine)" stroke="#e8bcff" strokeOpacity=".55" strokeWidth="1.1" d="M27 6 5 27a8 8 0 0 0 0 11l19 19a6 6 0 0 0 4 2h12L20 38a5 5 0 0 1 0-7l8-8zm11-4h7a3 3 0 0 1 3 3v12l12 12a7 7 0 0 1 0 10L44 55l-8-8 12-12a4 4 0 0 0 0-5L37 19V3a1 1 0 0 1 1-1ZM33 24l9 9-9 9-9-9z"/></svg></span></span>
+      <span className="orbit-badge"><span className="orbit-emblem orbit-oxygen" title="Oxygeni HUB"><svg viewBox="0 0 64 64"><defs><linearGradient id="oxygen-shine" x2=".85" y2="1"><stop stopColor="#e5c8ff"/><stop offset=".52" stopColor="#a762ed"/><stop offset="1" stopColor="#4c168c"/></linearGradient></defs><path fill="url(#oxygen-shine)" stroke="#e8bcff" strokeOpacity=".55" strokeWidth="1.1" d="M27 6 5 27a8 8 0 0 0 0 11l19 19a6 6 0 0 0 4 2h12L20 38a5 5 0 0 1 0-7l8-8zm11-4h7a3 3 0 0 1 3 3v12l12 12a7 7 0 0 1 0 10L44 55l-8-8 12-12a4 4 0 0 0 0-5L37 19V3a1 1 0 0 1 1-1ZM33 24l9 9-9 9-9-9z"/></svg></span></span>
       </div></div><p className="kicker">Engenharia de Software <span>e ADS</span></p></section>
       </div></div>
     </>
@@ -90,7 +90,7 @@ export function Projects() {
               <span className="project-art" aria-hidden="true">TechX</span>
               <div className="project-summary">
                 <h3>TechX · Universidade Ceuma</h3>
-                <p>O TechX reúne atividades de desenvolvimento de projetos em equipe na Universidade Ceuma, em parceria com o Oxygen Hub.</p>
+                <p>O TechX reúne atividades de desenvolvimento de projetos em equipe na Universidade Ceuma, em parceria com o Oxygeni HUB.</p>
                 <button type="button" className="project-control project-story-open" aria-haspopup="dialog" aria-controls="techx-details">Ver projeto <span aria-hidden="true">↗</span></button>
               </div>
             </div>
@@ -100,7 +100,7 @@ export function Projects() {
               <span className="project-art"><img src={conversationalAi} width="488" height="488" loading="lazy" alt="" /></span>
               <div className="project-summary">
                 <h3>Hubia · IA conversacional</h3>
-                <p>A Hubia é uma IA conversacional desenvolvida pela Liga Acadêmica de Inteligência Artificial (LIA) para o Oxygen Hub. A proposta é que visitantes usem uma tela sensível ao toque para conversar com a IA, tirar dúvidas e conhecer o hub.</p>
+                <p>A Hubia é uma IA conversacional desenvolvida pela Liga Acadêmica de Inteligência Artificial (LIA) para o Oxygeni HUB. A proposta é que visitantes usem uma tela sensível ao toque para conversar com a IA, tirar dúvidas e conhecer o hub.</p>
                 <button type="button" className="project-control project-story-open" aria-haspopup="dialog" aria-controls="ruby-details">Ver projeto <span aria-hidden="true">↗</span></button>
               </div>
             </div>
@@ -139,13 +139,13 @@ export function Projects() {
         <dialog className="project-dialog" id="techx-details" aria-labelledby="techx-title">
           <form method="dialog"><button className="project-control" autoFocus>Fechar</button></form>
           <h3 id="techx-title">TechX · Universidade Ceuma</h3>
-          <p>O TechX reúne atividades de desenvolvimento de projetos em equipe na Universidade Ceuma, em parceria com o Oxygen Hub.</p>
+          <p>O TechX reúne atividades de desenvolvimento de projetos em equipe na Universidade Ceuma, em parceria com o Oxygeni HUB.</p>
           <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531367634601181184/">Ver publicação sobre o TechX no LinkedIn</a></p>
         </dialog>
         <dialog className="project-dialog" id="ruby-details" aria-labelledby="ruby-title">
           <form method="dialog"><button className="project-control" autoFocus>Fechar</button></form>
           <h3 id="ruby-title">Hubia · IA conversacional</h3>
-          <p>A Hubia é uma IA conversacional desenvolvida pela Liga Acadêmica de Inteligência Artificial (LIA) para o Oxygen Hub. A proposta é que visitantes usem uma tela sensível ao toque para conversar com a IA, tirar dúvidas e conhecer o hub.</p>
+          <p>A Hubia é uma IA conversacional desenvolvida pela Liga Acadêmica de Inteligência Artificial (LIA) para o Oxygeni HUB. A proposta é que visitantes usem uma tela sensível ao toque para conversar com a IA, tirar dúvidas e conhecer o hub.</p>
           <p>Minha contribuição é no desenvolvimento front-end da interface que os visitantes usarão para interagir com a Hubia.</p>
           <img src={conversationalAi} width="488" height="488" loading="lazy" alt="Interface roxa da IA conversacional Hubia" />
         </dialog>
@@ -174,7 +174,7 @@ export function TechnologyBand() {
     <>
       <div className="scroll-band" aria-hidden="true">
         <div className="scroll-band-row">Python · YOLOv8 · Deep learning · Figma · Python · YOLOv8 · Deep learning · Figma</div>
-        <div className="scroll-band-row">HTML · CSS · JavaScript · Oxygen Hub · HTML · CSS · JavaScript · Oxygen Hub</div>
+        <div className="scroll-band-row">HTML · CSS · JavaScript · Oxygeni HUB · HTML · CSS · JavaScript · Oxygeni HUB</div>
       </div>
     </>
   );
@@ -188,7 +188,7 @@ export function About() {
         <div className="about-layout">
           <div className="about-copy" data-reveal="">
             <p className="scroll-statement">Sou estudante de Engenharia de Software e Análise e Desenvolvimento de Sistemas (ADS) na Universidade Ceuma.</p>
-            <p>No Oxygen Hub, desenvolvo projetos reais em equipe e aplico o que aprendo para resolver problemas na prática.</p>
+            <p>No Oxygeni HUB, desenvolvo projetos reais em equipe e aplico o que aprendo para resolver problemas na prática.</p>
           </div>
           <figure className="about-photo" data-reveal="">
               <img src={computerPortrait} width="6000" height="4000" loading="lazy" decoding="async" alt="Odorlan Yves trabalhando em frente a um computador amarelo" />
@@ -231,11 +231,11 @@ export function Information() {
           </div>
           <div data-reveal="">
             <dt>Liga Acadêmica de Inteligência Artificial</dt>
-            <dd><strong>Desenvolvimento front-end da Hubia</strong>Faço parte da LIA e contribuo com a interface da IA conversacional criada para o Oxygen Hub.</dd>
+            <dd><strong>Desenvolvimento front-end da Hubia</strong>Faço parte da LIA e contribuo com a interface da IA conversacional criada para o Oxygeni HUB.</dd>
           </div>
           <div data-reveal="">
             <dt>Projetos em equipe</dt>
-            <dd><strong>Oxygen Hub</strong>Participo dos desafios propostos aos alunos e aplico o que aprendo no desenvolvimento de projetos práticos.</dd>
+            <dd><strong>Oxygeni HUB</strong>Participo dos desafios propostos aos alunos e aplico o que aprendo no desenvolvimento de projetos práticos.</dd>
           </div>
         </dl>
       </section>
