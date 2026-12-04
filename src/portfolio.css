@@ -138,8 +138,13 @@ body[data-scroll-motion="off"] .grid details,body[data-scroll-motion="off"] .gri
 .orbit-codex{--rim:#d2c9ff;--tint:#483393;--glow:#9c83ff;--depth:#33206b;--halo:#7766ef9c;--tilt:-14deg;--lean:-8deg}
 .codex-prompt{fill:none;stroke:#fff;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
 .orbit-claude{--rim:#ffd0ad;--tint:#8f412b;--glow:#ff8f59;--depth:#6f2c22;--halo:#f0794996;--tilt:13deg;--lean:7deg}
-.orbit-claude path{fill:none;stroke:#ffe7cc;stroke-width:5.2;stroke-linecap:round;filter:drop-shadow(-1px 2px 1px #a54c2d)}
-.orbit-vscode{--rim:#b5eaff;--tint:#164d82;--glow:#63ccff;--depth:#0e315c;--halo:#439ee599;--tilt:-13deg;--lean:-7deg}
+.orbit-claude path{fill:none;stroke:#ffe7cc;stroke-width:5.2;stroke-linecap:round;filter:drop-shadow(1px 2px #b45937) drop-shadow(1px 2px #5c281d)}
+.orbit-codex svg > path:first-of-type{
+  stroke:#ded7ff;
+  stroke-width:.85;
+  paint-order:stroke fill;
+  filter:drop-shadow(1px 2px #292069) drop-shadow(1px 2px #140e3f);
+}
 :root{--base:#101112;--ink:#f4f2ed;--muted:#bebdc4;--edge:#f1eee32e;--accent:#d9d6ee;--surface:#191a1d;--surface-raised:#232428}
 body{background:var(--base)}
 .code-backdrop pre,.code-backdrop pre:nth-child(2),.code-backdrop pre:nth-child(3){color:#d2cedd18}
@@ -399,7 +404,6 @@ body[data-scroll-motion="on"] #titulo-projetos{width:1px;height:1px;overflow:hid
 .about-section .skills .tech-icon[data-flight-slot] .travel-icon:not([data-emblem]){padding:0;border:0;background:none;box-shadow:none}
 .about-section .skills .tech-icon[data-flight-slot] svg{max-height:none;filter:drop-shadow(2px 4px 2px #120923) drop-shadow(0 0 6px #aa63d97a)}
 .travel-icons .travel-icon[data-emblem],
-.about-section .skills .travel-icon[data-emblem],
 .about-section .skills :is(.tech-ux,.tech-ui){
   padding:0;
   border:1px solid var(--rim);
@@ -408,6 +412,10 @@ body[data-scroll-motion="on"] #titulo-projetos{width:1px;height:1px;overflow:hid
   box-shadow:inset 0 0 0 2px #090813b5,inset 2px 2px 5px #fff9,inset -2px -2px 7px var(--glow),3px 5px 0 var(--depth),0 5px 14px var(--halo);
 }
 .travel-icon[data-emblem] svg{width:72%;height:72%}
+.orbit-badge :is(.orbit-claude,.orbit-codex) svg,
+.travel-icons .travel-icon:is(.orbit-claude,.orbit-codex) svg{
+  filter:drop-shadow(0 0 4px var(--halo));
+}
 .about-section .skills :is(.tech-ux,.tech-ui){color:var(--rim);text-shadow:1px 2px var(--depth),0 0 9px var(--glow)}
 .about-section .skills .tech-ux{--rim:#f6c6f8;--tint:#87468f;--depth:#502252;--halo:#d486db88}
 .about-section .skills .tech-ui{--rim:#d9d0ff;--tint:#5b469d;--depth:#342766;--halo:#987cff88}

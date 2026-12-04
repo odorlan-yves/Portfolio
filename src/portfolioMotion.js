@@ -107,7 +107,7 @@ export function mountPortfolioMotion() {
     [.13,.27,1.3,-22,-20], [.88,.69,1.6,-14,15], [.48,.23,.65,-16,-15],
     [.72,.45,.72,-7,20], [.06,.63,.95,-12,-21], [.30,.80,.85,-30,17],
     [.96,.32,1.2,-5,24], [.25,.43,1.1,-19,-12], [.74,.86,.70,-23,15],
-    [.60,.59,.78,-10,20], [.41,.73,.88,-18,12]
+    [.60,.59,.78,-10,20]
   ];
 
   const iconScenes = [
@@ -172,7 +172,8 @@ export function mountPortfolioMotion() {
       const target = slot && landingZone.top < height ? slot.getBoundingClientRect() : null;
       const delayDistance = (index % 4) * 18;
       const landing = target ? 1 - projectRamp(target.top, height * .58 - delayDistance, height * .96 - delayDistance) : 0;
-      const exit = slot ? 0 : 1 - projectRamp(landingZone.top, height * .65, height * .98);
+      const keepsTraveling = tile.matches('.orbit-claude, .orbit-codex');
+      const exit = slot || keepsTraveling ? 0 : 1 - projectRamp(landingZone.top, height * .65, height * .98);
       if (landing === 1) {
         if (tile.parentElement !== slot) slot.append(tile);
         continue;
