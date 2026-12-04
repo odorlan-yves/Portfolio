@@ -266,13 +266,7 @@ body[data-scroll-motion="on"] .expertise-tags{justify-content:center;margin-top:
   }
 
   body[data-scroll-motion="on"] .expertise-stage .expertise-scene {
-    width: 88%;
-    transform: translate3d(
-      clamp(-.5rem, var(--area-x, 0px), .5rem),
-      var(--area-y, 0px),
-      var(--area-z, 0px)
-    ) rotateY(clamp(-12deg, var(--area-turn, 0deg), 12deg));
-    translate: none;
+    width: 72%;
   }
 
   body[data-scroll-motion="on"] .expertise-card {
