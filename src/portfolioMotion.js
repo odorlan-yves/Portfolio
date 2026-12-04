@@ -73,6 +73,7 @@ export function mountPortfolioMotion() {
   const portrait = composition.querySelector('.portrait-stage');
   const badges = [...composition.querySelectorAll('.orbit-badge')];
   const travelLayer = document.querySelector('.travel-icons');
+  const aboutPhoto = document.querySelector('.about-photo');
   const skillSlots = [...document.querySelectorAll('#sobre .skills .tech-icon')]
     .filter(slot => !slot.matches('.tech-ux, .tech-ui'));
   for (const slot of skillSlots) {
@@ -148,6 +149,22 @@ export function mountPortfolioMotion() {
     const origin = scrollProgress < 1 ? composition.getBoundingClientRect() : null;
     const landingZone = skillSlots[0].closest('.skills').getBoundingClientRect();
     travelLayer.toggleAttribute('data-landing', landingZone.top < height);
+
+    const photo = aboutPhoto.getBoundingClientRect();
+    if (photo.bottom > 0 && photo.top < height) {
+      const { left, top, right, bottom } = photo;
+      const radius = parseFloat(getComputedStyle(aboutPhoto).borderTopLeftRadius);
+      // Cut the photo out of the icon layer, including during the photo's reveal.
+      const viewportPath = `M0 0H${width}V${height}H0Z`;
+      const photoPath = `M${left + radius} ${top}H${right - radius}
+        Q${right} ${top} ${right} ${top + radius}V${bottom - radius}
+        Q${right} ${bottom} ${right - radius} ${bottom}H${left + radius}
+        Q${left} ${bottom} ${left} ${bottom - radius}V${top + radius}
+        Q${left} ${top} ${left + radius} ${top}Z`;
+      travelLayer.style.clipPath = `path(evenodd, "${viewportPath} ${photoPath.replace(/\s+/g, ' ')}")`;
+    } else {
+      travelLayer.style.removeProperty('clip-path');
+    }
 
     for (const [index, tile] of travelingIcons.entries()) {
       const badge = badgePositions[index];
@@ -523,6 +540,7 @@ export function mountPortfolioMotion() {
     cancelAnimationFrame(scrollFrame);
     cancelAnimationFrame(animationFrame);
     travelingIcons.forEach(icon => icon.remove());
+    travelLayer.style.removeProperty('clip-path');
     for (const [slot, nodes] of savedSlots) slot.replaceChildren(...nodes);
     statement.replaceChildren(...savedStatement);
     backdropColumns.forEach(column => column.remove());
