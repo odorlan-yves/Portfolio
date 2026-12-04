@@ -139,6 +139,7 @@ body[data-scroll-motion="off"] .grid details,body[data-scroll-motion="off"] .gri
 .codex-prompt{fill:none;stroke:#fff;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
 .orbit-claude{--rim:#ffd0ad;--tint:#8f412b;--glow:#ff8f59;--depth:#6f2c22;--halo:#f0794996;--tilt:13deg;--lean:7deg}
 .orbit-claude path{fill:none;stroke:#ffe7cc;stroke-width:5.2;stroke-linecap:round;filter:drop-shadow(-1px 2px 1px #a54c2d)}
+.orbit-vscode{--rim:#b5eaff;--tint:#164d82;--glow:#63ccff;--depth:#0e315c;--halo:#439ee599;--tilt:-13deg;--lean:-7deg}
 :root{--base:#101112;--ink:#f4f2ed;--muted:#bebdc4;--edge:#f1eee32e;--accent:#d9d6ee;--surface:#191a1d;--surface-raised:#232428}
 body{background:var(--base)}
 .code-backdrop pre,.code-backdrop pre:nth-child(2),.code-backdrop pre:nth-child(3){color:#d2cedd18}
@@ -393,15 +394,23 @@ body[data-scroll-motion="on"] #titulo-projetos{width:1px;height:1px;overflow:hid
 .about-section .skills{grid-auto-flow:column;grid-auto-columns:minmax(4.5rem,1fr);grid-template-columns:none;overflow-x:auto;padding:.25rem .15rem .6rem;scrollbar-width:thin}
 .travel-icons .travel-icon{padding:0;border:0;background:none;box-shadow:none}
 .travel-icons .travel-icon svg{max-height:none;filter:drop-shadow(0 0 9px #ed79ed70)}
-.travel-icons .travel-icon[data-emblem]{border:1px solid var(--rim);border-radius:22%;background:linear-gradient(146deg,#fff7 3%,var(--tint) 22%,#15111e 41%,#080712 74%,var(--tint) 100%);box-shadow:inset 0 0 0 2px #090813b5,inset 2px 2px 5px #fff9,inset -2px -2px 7px var(--glow),3px 5px 0 var(--depth),0 5px 14px var(--halo)}
-.travel-icons .travel-icon[data-emblem] svg{width:72%;height:72%;filter:drop-shadow(0 1px 3px var(--halo))}
 .about-section .skills li .tech-icon{--tile-yaw:-13deg;--tile-roll:-7deg;transform:perspective(210px) rotateX(13deg) rotateY(var(--tile-yaw)) rotateZ(var(--tile-roll))}
 .about-section .skills li:nth-child(even) .tech-icon{--tile-yaw:13deg;--tile-roll:7deg}
-.about-section .skills .tech-icon[data-flight-slot] .travel-icon{padding:0;border:0;background:none;box-shadow:none}
+.about-section .skills .tech-icon[data-flight-slot] .travel-icon:not([data-emblem]){padding:0;border:0;background:none;box-shadow:none}
 .about-section .skills .tech-icon[data-flight-slot] svg{max-height:none;filter:drop-shadow(2px 4px 2px #120923) drop-shadow(0 0 6px #aa63d97a)}
-.about-section .skills :is(.tech-ux,.tech-ui){border:1px solid #dac2fa9c;border-radius:22%;background:linear-gradient(146deg,#ead4ff75,var(--tile-tint) 27%,#1f132e 63%,#26183b);box-shadow:inset 2px 2px 5px #f0ddff84,inset -2px -2px 7px var(--glow),3px 4px 0 #35214c,0 5px 12px #a26cde7a}
-.about-section .skills .tech-ux{--tile-tint:#87468f}
-.about-section .skills .tech-ui{--tile-tint:#5b469d}
+.travel-icons .travel-icon[data-emblem],
+.about-section .skills .travel-icon[data-emblem],
+.about-section .skills :is(.tech-ux,.tech-ui){
+  padding:0;
+  border:1px solid var(--rim);
+  border-radius:22%;
+  background:linear-gradient(146deg,#fff7 3%,var(--tint) 22%,#15111e 41%,#080712 74%,var(--tint) 100%);
+  box-shadow:inset 0 0 0 2px #090813b5,inset 2px 2px 5px #fff9,inset -2px -2px 7px var(--glow),3px 5px 0 var(--depth),0 5px 14px var(--halo);
+}
+.travel-icon[data-emblem] svg{width:72%;height:72%}
+.about-section .skills :is(.tech-ux,.tech-ui){color:var(--rim);text-shadow:1px 2px var(--depth),0 0 9px var(--glow)}
+.about-section .skills .tech-ux{--rim:#f6c6f8;--tint:#87468f;--depth:#502252;--halo:#d486db88}
+.about-section .skills .tech-ui{--rim:#d9d0ff;--tint:#5b469d;--depth:#342766;--halo:#987cff88}
 .project-stage{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:clamp(.6rem,2vh,1.25rem);padding:clamp(2.25rem,6vh,4rem) 0 clamp(.9rem,3vh,2rem);perspective-origin:50% 43%;cursor:grab}
 .project-stage:has(.project-card:active){cursor:grabbing}
 .project-stage .project-card,.project-stage .project-card:is([aria-controls="ruby-details"],[aria-controls="vision-details"]){grid-area:1/1;width:min(19vw,24svh,17rem);aspect-ratio:5/8;transform-origin:center;border-width:clamp(2px,.32vw,5px);filter:brightness(var(--project-brightness,1))}

@@ -39,6 +39,13 @@ export function Opening() {
       <span className="orbit-badge"><svg viewBox="996 824 202 201"><use href="#portrait-source" clipPath="url(#portrait-js)"/></svg></span>
       <span className="orbit-badge"><span className="orbit-emblem orbit-claude" title="Claude"><svg viewBox="0 0 64 64"><path d="M31 32 8 34m23-2L12 20m19 12L21 9m10 23L32 7m-1 25L44 11M31 32l22-13M31 32l25-2m-25 2 21 10M31 32l15 20M31 32l3 25m-3-25L22 54m9-22L9 46"/></svg></span></span>
       <span className="orbit-badge"><span className="orbit-emblem orbit-codex" title="Codex"><svg viewBox="0 0 64 64"><defs><linearGradient id="codex-blue" x1="0" x2="0" y1="0" y2="1"><stop stopColor="#a89af5"/><stop offset=".49" stopColor="#7491f1"/><stop offset="1" stopColor="#4035e7"/></linearGradient></defs><path fill="url(#codex-blue)" d="M33 3c6 0 11 3 14 7 9-1 15 6 14 14 5 6 4 15-2 20-2 8-9 13-16 12-5 7-15 8-21 1-9 2-17-5-17-14C-1 36 1 26 7 22 7 14 14 9 21 9c3-4 7-6 12-6Z"/><path className="codex-prompt" d="m19 25 5 8-5 8m15 0h11"/></svg></span></span>
+      <span className="orbit-badge"><span className="orbit-emblem orbit-vscode" title="VS Code">
+        <svg viewBox="0 0 64 64">
+          <path fill="#0077bd" d="M5 20l7-5 37 29v12L5 25z"/>
+          <path fill="#179bea" d="M5 44l7 5 37-29V8L5 39z"/>
+          <path fill="#63ccff" d="M49 8l11 6v36l-11 6z"/>
+        </svg>
+      </span></span>
       <span className="orbit-badge"><span className="orbit-emblem orbit-oxygen" title="Oxygeni HUB"><svg viewBox="0 0 64 64"><defs><linearGradient id="oxygen-shine" x2=".85" y2="1"><stop stopColor="#e5c8ff"/><stop offset=".52" stopColor="#a762ed"/><stop offset="1" stopColor="#4c168c"/></linearGradient></defs><path fill="url(#oxygen-shine)" stroke="#e8bcff" strokeOpacity=".55" strokeWidth="1.1" d="M27 6 5 27a8 8 0 0 0 0 11l19 19a6 6 0 0 0 4 2h12L20 38a5 5 0 0 1 0-7l8-8zm11-4h7a3 3 0 0 1 3 3v12l12 12a7 7 0 0 1 0 10L44 55l-8-8 12-12a4 4 0 0 0 0-5L37 19V3a1 1 0 0 1 1-1ZM33 24l9 9-9 9-9-9z"/></svg></span></span>
       </div></div><p className="kicker">Engenharia de Software <span>e ADS</span></p></section>
       </div></div>
@@ -204,6 +211,9 @@ export function About() {
       <li><span className="tech-icon tech-html" aria-hidden="true">5</span>HTML</li>
       <li><span className="tech-icon tech-css" aria-hidden="true">#</span>CSS</li>
       <li><span className="tech-icon tech-js" aria-hidden="true">JS</span>JavaScript</li>
+      <li><span className="tech-icon orbit-claude" aria-hidden="true">✳</span>Claude</li>
+      <li><span className="tech-icon orbit-codex" aria-hidden="true">›_</span>Codex</li>
+      <li><span className="tech-icon orbit-vscode" aria-hidden="true">VS</span>VS Code</li>
       <li><span className="tech-icon tech-ux" aria-hidden="true">UX</span>UX</li>
       <li><span className="tech-icon tech-ui" aria-hidden="true">UI</span>UI</li>
       </ul>
