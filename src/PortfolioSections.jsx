@@ -231,7 +231,7 @@ export function Information() {
           </div>
           <div data-reveal="">
             <dt>Liga Acadêmica de Inteligência Artificial</dt>
-            <dd><strong>Desenvolvimento front-end da Hubia</strong>Faço parte da LIA e contribuo com a interface da IA conversacional criada para o Oxygeni HUB.</dd>
+            <dd>Faço parte da LIA, a Liga Acadêmica de Inteligência Artificial.</dd>
           </div>
           <div data-reveal="">
             <dt>Projetos em equipe</dt>
